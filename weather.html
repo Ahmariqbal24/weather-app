@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="w.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <!-- Main container -->
+    <div id="container">
+      <!-- Date and time -->
+      <div id="date-time">
+        <div id="time">
+          <span id="h"></span><span>:</span><span id="m"></span><span>:</span
+          ><span id="s"></span>
+        </div>
+        <div id="date"><span id="dt"></span><span>:</span><span id="mt"></span><span>:</span
+          ><span id="y"></div>
+      </div>
+      <!-- Countries Search Bar -->
+      <div id="search-bar">
+        <input
+          type="text"
+          placeholder="Search country name here"
+          id="search"
+          class="sElemnts"
+        />
+        <button class="sElemnts">
+          <i id="searchIcon" class="fa-solid fa-magnifying-glass"></i>
+        </button>
+      </div>
+      <!-- Countries Flag And Name -->
+      <div id="countries">
+        <img src="https://flagsapi.com/AE/flat/64.png" id="flag" />
+        <select id="countryName"></select>
+      </div>
+      <!-- Temperature -->
+      <div id="temperature">
+        <div id="day-type">
+          <p>☀️</p>
+          <p id="day">Sunny</p>
+        </div>
+        <p id="num">
+          22<sup><i class="fa-regular fa-circle"></i></sup>
+          <sup id="type">C</sup>
+        </p>
+      </div>
+      <!-- Humidity And Wind -->
+      <div id="hum-wind">
+        <div id="humidity">
+          <i class="fa-solid fa-compass"></i>
+          <div id="humiPrcnt">
+            <p>Direction</p>
+            <p id="directionPoint">100<sup><i class="fa-regular fa-circle" id="dirCircule"></i></sup></p>
+          </div>
+        </div>
+        <div id="wind">
+          <i class="fa-solid fa-wind"></i>
+          <div id="windPrcnt">
+            <p>Wind</p>
+            <p id="windSpeed">12 km/h</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Coordinates Of Countries-->
+    <script src="coords.js"></script>
+    <!-- Countries And CountryCode  -->
+    <script src="code.js"></script>
+    <!-- Main js file -->
+    <script src="api.js"></script>
+  </body>
+</html>
